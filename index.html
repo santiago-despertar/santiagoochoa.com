@@ -6,6 +6,9 @@
 <title>Santiago Ochoa | SEO, AI Search and Social Media for Food and B2B Brands</title>
 <meta name="description" content="Santiago Ochoa helps food, CPG and B2B brands get found on Google and AI search like ChatGPT, with SEO, content, social media, branding and digital PR. Bilingual in English and Spanish.">
 <link rel="canonical" href="https://santiagoochoa.com/">
+<link rel="alternate" hreflang="en" href="https://santiagoochoa.com/">
+<link rel="alternate" hreflang="es" href="https://santiagoochoa.com/es/">
+<link rel="alternate" hreflang="x-default" href="https://santiagoochoa.com/">
 <meta name="theme-color" content="#ffffff">
 <link rel="apple-touch-icon" href="favicon.svg">
 <meta property="og:title" content="Santiago Ochoa | SEO, AI Search and Social Media">
@@ -23,7 +26,7 @@
   "name": "Santiago Ochoa Rigby",
   "alternateName": "Santiago Ochoa",
   "url": "https://santiagoochoa.com/",
-  "email": "mailto:santiago@santiagoochoa.com",
+  "email": "mailto:contact@santiagoochoa.com",
   "jobTitle": "SEO and Digital Marketing Consultant",
   "knowsAbout": ["Search Engine Optimization", "Generative Engine Optimization", "AI Search", "Content Strategy", "Social Media Marketing", "Brand Design", "Digital PR", "B2B Marketing", "Webflow", "Shopify"],
   "knowsLanguage": ["en", "es"],
@@ -56,7 +59,12 @@
   .pill{display:inline-flex;align-items:center;gap:8px;border-radius:980px;font-weight:500;transition:transform .2s ease, background .2s ease, opacity .2s ease}
   .pill.dark{background:var(--ink);color:#fff;padding:14px 26px;font-size:17px}
   .pill.dark:hover{transform:scale(1.03);background:#000}
-  .navcta{font-size:12px;font-weight:500;color:#fff;background:var(--ink);border-radius:980px;padding:5px 12px;line-height:1.4;transition:background .2s}
+  .navcta{font-size:14px;font-weight:500;color:#fff;background:var(--ink);border-radius:980px;padding:7px 16px;line-height:1.4;transition:background .2s}
+  .navr{display:flex;align-items:center;gap:12px}
+  .lang{display:inline-flex;border:1px solid var(--line);border-radius:980px;padding:2px;font-size:12px;font-weight:600}
+  .lang a{padding:4px 9px;border-radius:980px;color:var(--faint);transition:color .2s,background .2s}
+  .lang a:hover{color:var(--ink)}
+  .lang a.on{background:var(--ink);color:#fff}
   .navcta:hover{background:#000}
   .link{color:var(--blue);font-size:17px;display:inline-flex;align-items:center;gap:4px}
   .link:hover{text-decoration:underline}
@@ -216,13 +224,13 @@
 
 <header>
   <nav class="wrap">
-    <a href="#" class="brand" aria-label="Santiago Ochoa, home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="#1d1d1f"/><path d="M32 4 A14 14 0 0 0 32 32 A14 14 0 0 1 32 60 A28 28 0 0 0 32 4Z" fill="url(#mg)"/></svg>Santiago Ochoa</a>
+    <a href="#" class="brand" aria-label="Santiago Ochoa, home"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="5.5"/><path d="M32 6 A13 13 0 0 0 32 32 A13 13 0 0 1 32 58" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>Santiago Ochoa</a>
     <div class="menu">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#experience">Experience</a>
     </div>
-    <a href="#contact" class="navcta">Contact</a>
+    <div class="navr"><div class="lang" role="group" aria-label="Language"><a href="/" class="on" hreflang="en" lang="en">EN</a><a href="/es/" hreflang="es" lang="es">ES</a></div><a href="#contact" class="navcta">Contact</a></div>
   </nav>
 </header>
 
@@ -370,10 +378,10 @@
       <h2 class="rv">Let's talk about your brand.</h2>
       <p class="sub rv d1">Tell me about your company and what you want to grow. I usually reply within a day.</p>
       <div class="ctas rv d2">
-        <a href="mailto:santiago@santiagoochoa.com" class="pill dark">santiago@santiagoochoa.com</a>
+        <a href="mailto:contact@santiagoochoa.com" class="pill dark">contact@santiagoochoa.com</a>
         <a href="https://www.linkedin.com/in/santiago-ochoa-rigby/" class="link" target="_blank" rel="noopener">LinkedIn <span class="chev">›</span></a>
       </div>
-      <p class="es rv d3">También trabajo en español.</p>
+      <p class="es rv d3">También trabajo en español. <a href="/es/" style="color:var(--blue)">Ver en español</a></p>
     </div>
   </section>
 </main>
