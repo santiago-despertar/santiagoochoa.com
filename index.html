@@ -50,13 +50,14 @@
   header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(255,255,255,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
   nav{height:52px;display:flex;align-items:center;justify-content:space-between}
   .brand{font-weight:600;font-size:15px;letter-spacing:-.01em;display:inline-flex;align-items:center;gap:9px}
-  .brand svg{width:24px;height:24px;display:block}
+  .brand svg{width:22px;height:22px;display:block}
   .menu{display:flex;gap:30px;font-size:13px;color:#424245}
   .menu a:hover{color:var(--ink)}
   .pill{display:inline-flex;align-items:center;gap:8px;border-radius:980px;font-weight:500;transition:transform .2s ease, background .2s ease, opacity .2s ease}
   .pill.dark{background:var(--ink);color:#fff;padding:14px 26px;font-size:17px}
   .pill.dark:hover{transform:scale(1.03);background:#000}
-  .pill.sm{padding:7px 15px;font-size:13px}
+  .navcta{font-size:12px;font-weight:500;color:#fff;background:var(--ink);border-radius:980px;padding:5px 12px;line-height:1.4;transition:background .2s}
+  .navcta:hover{background:#000}
   .link{color:var(--blue);font-size:17px;display:inline-flex;align-items:center;gap:4px}
   .link:hover{text-decoration:underline}
   .link .chev{transition:transform .2s}
@@ -215,13 +216,13 @@
 
 <header>
   <nav class="wrap">
-    <a href="#" class="brand"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><rect width="64" height="64" rx="16" fill="#1d1d1f"/><circle cx="32" cy="32" r="17" fill="url(#mg)"/><circle cx="39" cy="26" r="12.5" fill="#1d1d1f"/></svg>Santiago Ochoa</a>
+    <a href="#" class="brand" aria-label="Santiago Ochoa, home"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a84ff"/><stop offset=".5" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff6b3d"/></linearGradient></defs><circle cx="32" cy="32" r="28" fill="#1d1d1f"/><path d="M32 4 A14 14 0 0 0 32 32 A14 14 0 0 1 32 60 A28 28 0 0 0 32 4Z" fill="url(#mg)"/></svg>Santiago Ochoa</a>
     <div class="menu">
       <a href="#about">About</a>
       <a href="#services">Services</a>
       <a href="#experience">Experience</a>
     </div>
-    <a href="#contact" class="pill dark sm">Contact</a>
+    <a href="#contact" class="navcta">Contact</a>
   </nav>
 </header>
 
